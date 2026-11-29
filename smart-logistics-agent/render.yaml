@@ -1,0 +1,30 @@
+# Render Blueprint: one free web service (Streamlit UI public, FastAPI internal).
+# Render Dashboard -> New -> Blueprint -> pick this repo. You will be asked for the secret values.
+services:
+  - type: web
+    name: ne-logistics-agent
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /_stcore/health
+    envVars:
+      - key: APP_MODE
+        value: all
+      - key: LLM_PROVIDER
+        value: gemini
+      - key: GEMINI_API_KEY
+        sync: false          # paste your key in the dashboard; never commit it
+      - key: ORS_API_KEY
+        sync: false
+      - key: ROUTING_PROVIDERS
+        value: ors,osrm,offline
+      - key: API_KEYS
+        generateValue: true  # random internal API key
+      - key: APP_PASSWORD
+        sync: false          # optional: password to open the dashboard (leave empty for public)
+      - key: HIDE_SETTINGS
+        value: "true"
+      - key: DATABASE_URL
+        value: sqlite:////tmp/shipments.db
+      - key: RATE_LIMIT_PER_MINUTE
+        value: "120"

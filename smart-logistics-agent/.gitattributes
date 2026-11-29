@@ -1,0 +1,3 @@
+# keep Unix line endings for shell scripts so the Docker container can run them
+*.sh text eol=lf
+Dockerfile text eol=lf

@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+# runtime data (root-level only; app/data holds source data and must be committed)
+/data/
+/logs/
+evals/report.json

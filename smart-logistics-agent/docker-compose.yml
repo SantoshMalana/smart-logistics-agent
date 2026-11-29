@@ -1,0 +1,12 @@
+# Local container run:  docker compose up --build   ->  http://localhost:8501
+services:
+  app:
+    build: .
+    env_file: .env
+    environment:
+      APP_MODE: all          # Streamlit UI on 8501, API internal
+      PORT: "8501"
+      HIDE_SETTINGS: "false"
+    ports: ["8501:8501"]
+    volumes: ["./data:/app/data", "./logs:/app/logs"]
+    restart: unless-stopped

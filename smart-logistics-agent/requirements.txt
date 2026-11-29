@@ -1,0 +1,23 @@
+# Core
+langgraph>=0.2
+google-genai>=1.0
+pydantic>=2.6
+pydantic-settings>=2.2
+sqlalchemy>=2.0
+httpx>=0.27
+networkx>=3.2
+numpy>=1.26
+
+# API + UI
+fastapi>=0.110
+uvicorn[standard]>=0.29
+streamlit>=1.50
+requests>=2.31
+
+# Telemetry
+opentelemetry-api>=1.24
+opentelemetry-sdk>=1.24
+opentelemetry-exporter-otlp-proto-http>=1.24
+
+# Optional: ChromaDB vector store (RAG_BACKEND=chroma). Not needed by default:
+#   pip install chromadb

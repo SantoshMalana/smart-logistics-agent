@@ -1,0 +1,65 @@
+{
+  "_note": "SIMULATED road alerts for the demo. In production this would be fed by state PWD / BRO / NHIDCL bulletins or a traffic data provider. 'edges' links the alert to offline-graph road segments; lat/lon/radius_km is used to match live (ORS/OSRM) route geometry.",
+  "alerts": [
+    {
+      "alert_id": "ALT-001",
+      "type": "landslide",
+      "severity": "high",
+      "location": "NH-13 between Bhalukpong and Bomdila (near Nechiphu)",
+      "lat": 27.138, "lon": 92.528, "radius_km": 6,
+      "edges": [["Bhalukpong", "Bomdila"]],
+      "description": "Major landslide; road blocked, clearance expected in 48 hours.",
+      "blocks_road": true,
+      "active": false,
+      "simulated": true
+    },
+    {
+      "alert_id": "ALT-002",
+      "type": "snow",
+      "severity": "medium",
+      "location": "Sela Pass (old road)",
+      "lat": 27.504, "lon": 92.106, "radius_km": 2,
+      "edges": [["Dirang", "Sela Pass"], ["Sela Pass", "Tawang"]],
+      "description": "Snowfall; old Sela Pass road intermittently closed. Use Sela Tunnel.",
+      "blocks_road": true,
+      "active": true,
+      "simulated": true
+    },
+    {
+      "alert_id": "ALT-003",
+      "type": "landslide",
+      "severity": "high",
+      "location": "NH-10 Siliguri-Gangtok (Teesta valley)",
+      "lat": 27.03, "lon": 88.48, "radius_km": 6,
+      "edges": [["Siliguri", "Gangtok"]],
+      "description": "Landslide; NH-10 closed. Divert via NH-717A (Lava).",
+      "blocks_road": true,
+      "active": false,
+      "simulated": true
+    },
+    {
+      "alert_id": "ALT-004",
+      "type": "landslide",
+      "severity": "medium",
+      "location": "NH-27 Dima Hasao (Lumding-Haflong)",
+      "lat": 25.46, "lon": 93.10, "radius_km": 8,
+      "edges": [["Lumding", "Haflong"]],
+      "description": "Debris on road; one-way traffic with delays of 2-3 hours.",
+      "blocks_road": false,
+      "active": true,
+      "simulated": true
+    },
+    {
+      "alert_id": "ALT-005",
+      "type": "landslide",
+      "severity": "medium",
+      "location": "NH-29 Dimapur-Kohima (Pagla Pahar stretch)",
+      "lat": 25.79, "lon": 93.92, "radius_km": 6,
+      "edges": [["Dimapur", "Kohima"]],
+      "description": "Loose debris after rain; heavy vehicles restricted during night hours.",
+      "blocks_road": false,
+      "active": true,
+      "simulated": true
+    }
+  ]
+}
